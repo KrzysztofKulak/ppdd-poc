@@ -1,0 +1,26 @@
+{
+  "name": "booking",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,inbox,web \"npm run dev -w backend\" \"npm run inbox -w backend\" \"npm run dev -w frontend\"",
+    "seed": "npm run seed -w backend",
+    "set-account": "npm run set-account -w backend --",
+    "test": "npm test -w backend",
+    "typecheck": "npm run typecheck -w backend && npm run typecheck -w frontend",
+    "build": "npm run build -w frontend",
+    "start": "npm start -w backend"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "typescript": "^7.1.2"
+  }
+}

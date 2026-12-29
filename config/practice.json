@@ -1,0 +1,154 @@
+{
+  "name": "Poradnia psychologiczna Dzień dobry: Gabinety online",
+  "welcome": "Poradnia psychologiczna online",
+  "timezone": "Europe/Warsaw",
+  "slotMinutes": 60,
+  "privacy": {
+    "version": "2026-12-26",
+    "controller": "[pełna nazwa, adres, NIP, REGON]",
+    "contact": "[e-mail], [telefon]",
+    "dataProtectionOfficer": "[imię i nazwisko], [e-mail]",
+    "bookingRetention": "[np. 12 miesięcy od planowanej wizyty]",
+    "transfers": "[Do sprawdzenia w umowie z Google] Wizyty odbywają się przez Google Meet, dlatego dane mogą być przekazywane poza Europejski Obszar Gospodarczy, w tym do USA. Podstawą jest decyzja Komisji Europejskiej o odpowiednim stopniu ochrony (Data Privacy Framework) lub standardowe klauzule umowne. Kopię zabezpieczeń można otrzymać, kontaktując się z Poradnią."
+  },
+  "about": "Tekst zastępczy. Jesteśmy malutkim gabinetem psychologicznym. Tutaj opiszemy, kim jesteśmy, jak pracujemy i dlaczego warto do nas przyjść, nawet jeśli jeszcze nie wiesz, od czego zacząć.",
+  "teamIntro": "JESTEŚMY WIĘCEJ NIŻ TYLKO ZESPOŁEM! JESTEŚMY RODZINĄ!!!!!!",
+  "pricesNote": "Ceny przykładowe, do podmiany na prawdziwe.",
+  "prices": [
+    {
+      "name": "Pierwsza konsultacja",
+      "price": "200 zł"
+    },
+    {
+      "name": "Sesja indywidualna",
+      "price": "180 zł"
+    },
+    {
+      "name": "Sesja dla par",
+      "price": "250 zł"
+    }
+  ],
+  "remote": {
+    "intro": "Tekst zastępczy. Spotykamy się online, więc potrzebujesz tylko spokojnego miejsca, internetu i kamery.",
+    "steps": [
+      "Wybierz specjalistę i wolny termin, a potem zostaw swoje dane.",
+      "Specjalista ma 24 godziny na potwierdzenie wizyty.",
+      "Po potwierdzeniu dostaniesz e-mail z linkiem do Google Meet.",
+      "O umówionej godzinie kliknij link i już jesteś na miejscu."
+    ]
+  },
+  "problems": [
+    {
+      "title": "Konsultacja psychologiczna dorosłych",
+      "description": "Jeśli masz problemy to się lecz xd Najlepiej z naszym specjalistą. To jest tekst zastępczy: tutaj opiszemy, z czym można przyjść na konsultację, jak wygląda spotkanie i co może być dalej. Pierwsza wizyta to po prostu rozmowa, więc nie musisz się do niej przygotowywać.",
+      "specialistIds": [
+        "dr-beetlejuice",
+        "weird-grandpa"
+      ]
+    },
+    {
+      "title": "Konsultacja psychologiczna dzieci i młodzieży",
+      "description": "Jeśli masz problemy to się lecz xd Najlepiej z naszym specjalistą. To jest tekst zastępczy: tutaj opiszemy, z czym zgłaszają się rodzice i nastolatki, jak wygląda spotkanie i kiedy uczestniczy w nim rodzic. Pierwsza wizyta to po prostu rozmowa, więc nie musisz się do niej przygotowywać.",
+      "specialistIds": [
+        "ballerina-capuccina",
+        "ballerina-cappucina-gruba"
+      ]
+    },
+    {
+      "title": "Diagnoza psychologiczna",
+      "description": "Jeśli masz problemy to się lecz xd Najlepiej z naszym specjalistą. To jest tekst zastępczy: tutaj opiszemy, kiedy warto zrobić diagnozę, z ilu spotkań się składa i co dostaje się na koniec. Pierwsza wizyta to po prostu rozmowa, więc nie musisz się do niej przygotowywać.",
+      "specialistIds": [
+        "weird-grandpa",
+        "ballerina-capuccina"
+      ]
+    }
+  ],
+  "tags": [
+    "Dorośli",
+    "Dzieci i młodzież",
+    "CBT",
+    "Uzależnienia",
+    "Seksuologia",
+    "ADHD",
+    "Spektrum Autyzmu",
+    "Depresja",
+    "Lęk",
+    "Zaburzenia osobowości",
+    "Samorozwój",
+    "Trauma"
+  ],
+  "specialists": [
+    {
+      "id": "dr-beetlejuice",
+      "name": "dr beetlejuice",
+      "title": "seksuolog",
+      "description": "HE'S DA BEST. HE'S BEEN BORN YESTERDAY SO HE KNOWS A LOT OF THINGS.",
+      "photo": "/specialists/dr-beetlejuice.png",
+      "tags": [
+        "Dorośli",
+        "CBT",
+        "Seksuologia",
+        "Depresja",
+        "Samorozwój"
+      ],
+      "bio": [
+        "Tekst zastępczy. Tutaj będzie dłuższy opis: z jakimi tematami pracuje ta osoba, w jakim nurcie i dla kogo jej spotkania będą dobrym wyborem.",
+        "Dalej opiszemy wykształcenie, ukończone szkolenia i doświadczenie, a także to, jak wygląda pierwsza wizyta i czego można się po niej spodziewać."
+      ]
+    },
+    {
+      "id": "weird-grandpa",
+      "name": "some weird grandpa",
+      "title": "ekspert od bycia bezdomnym",
+      "description": "I think he's mentally unwell.",
+      "photo": "/specialists/weird-grandpa.png",
+      "tags": [
+        "Dorośli",
+        "Uzależnienia",
+        "Depresja",
+        "Zaburzenia osobowości",
+        "Trauma"
+      ],
+      "bio": [
+        "Tekst zastępczy. Tutaj będzie dłuższy opis: z jakimi tematami pracuje ta osoba, w jakim nurcie i dla kogo jej spotkania będą dobrym wyborem.",
+        "Dalej opiszemy wykształcenie, ukończone szkolenia i doświadczenie, a także to, jak wygląda pierwsza wizyta i czego można się po niej spodziewać."
+      ]
+    },
+    {
+      "id": "ballerina-capuccina",
+      "name": "ballerina capuccina",
+      "title": "psycholog tańca",
+      "description": "She's jourgjous",
+      "photo": "/specialists/ballerina-capuccina.png",
+      "tags": [
+        "Dzieci i młodzież",
+        "Seksuologia",
+        "ADHD",
+        "Spektrum Autyzmu",
+        "Lęk"
+      ],
+      "bio": [
+        "Tekst zastępczy. Tutaj będzie dłuższy opis: z jakimi tematami pracuje ta osoba, w jakim nurcie i dla kogo jej spotkania będą dobrym wyborem.",
+        "Dalej opiszemy wykształcenie, ukończone szkolenia i doświadczenie, a także to, jak wygląda pierwsza wizyta i czego można się po niej spodziewać."
+      ]
+    },
+    {
+      "id": "ballerina-cappucina-gruba",
+      "name": "ballerina cappucina ale gruba xd",
+      "title": "psycholog bycia grubym xd",
+      "description": "Mommy.......",
+      "photo": "/specialists/ballerina-cappucina-gruba.png",
+      "tags": [
+        "Dzieci i młodzież",
+        "CBT",
+        "Uzależnienia",
+        "Lęk",
+        "Samorozwój"
+      ],
+      "bio": [
+        "Tekst zastępczy. Tutaj będzie dłuższy opis: z jakimi tematami pracuje ta osoba, w jakim nurcie i dla kogo jej spotkania będą dobrym wyborem.",
+        "Dalej opiszemy wykształcenie, ukończone szkolenia i doświadczenie, a także to, jak wygląda pierwsza wizyta i czego można się po niej spodziewać."
+      ]
+    }
+  ]
+}
